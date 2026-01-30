@@ -1,0 +1,57 @@
+{
+  "headTitle1": "Layout & Style",
+  "headTitle2": "Form & Table",
+  "moveShape": "Move Shape",
+  "movePosition": "Move Position",
+  "name": "Name",
+  "email": "Email",
+  "submit": "Submit",
+  "reset": "Reset",
+
+  "home": "Home",
+
+  "form": {
+    "title": "Title",
+    "firstname": "FirstName",
+    "lastname": "LastName",
+    "birthday": "Birthday",
+    "nationality": "Nationality",
+    "citizenId": "Citizen ID",
+    "gender": "Gender",
+    "male": "Male",
+    "female": "Female",
+    "unisex": "Unisex",
+    "mobilePhone": "Mobile Phone",
+    "passportNo": "Passport No",
+    "expectedSalary": "Expected Salary"
+  },
+
+  "table": {
+    "name": "Name",
+    "gender": "Gender",
+    "mobilePhone": "Mobile Phone",
+    "nationality": "Nationality",
+    "manage": "MANAGE",
+    "edit": "Edit",
+    "delete": "Delete",
+    "selectAll": "Select All",
+    "gender_Male": "Male",
+    "gender_Female": "Female",
+    "gender_Unisex": "Unisex",
+
+    "nationality_Thai": "Thai",
+    "nationality_French": "French",
+    "nationality_American": "American"
+  },
+
+  "placeholder": {
+    "title": "Title",
+    "select": "-- Please select --",
+    "birthday": "mm//dd/yy"
+  },
+
+  "message": {
+    "saveSuccess": "Save success",
+    "deleteSuccess": "Delete Success"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "headTitle1": "การจัดหน้าเว็บ",
+  "headTitle2": "การจัดหน้าฟอร์ม",
+  "moveShape": "เลื่อนรูปแบบ",
+  "movePosition": "เปลี่ยนตำแหน่ง",
+  "name": "ชื่อ",
+  "email": "อีเมล",
+  "submit": "ส่งข้อมูล",
+  "reset": "ล้างข้อมูล",
+
+  "home": "หน้าแรก",
+
+  "form": {
+    "title": "คำนำหน้า",
+    "firstname": "ชื่อจริง",
+    "lastname": "นามสกุล",
+    "birthday": "วันเกิด",
+    "nationality": "สัญชาติ",
+    "citizenId": "เลขประจำตัวประชาชน",
+    "gender": "เพศ",
+    "male": "ชาย",
+    "female": "หญิง",
+    "unisex": "ไม่ระบุ",
+    "mobilePhone": "หมายเลขโทรศัพท์มือถือ",
+    "passportNo": "หนังสือเดินทาง",
+    "expectedSalary": "เงินเดือนที่คาดหวัง"
+  },
+
+  "table": {
+    "name": "ชื่อ",
+    "gender": "เพศ",
+    "mobilePhone": "หมายเลขโทรศัพท์มือถือ",
+    "nationality": "สัญชาติ",
+    "manage": "จัดการ",
+    "edit": "แก้ไข",
+    "delete": "ลบ",
+    "selectAll": "เลือกทั้งหมด",
+    "gender_Male": "ผู้ชาย",
+    "gender_Female": "ผู้หญิง",
+    "gender_Unisex": "ไม่ระบุเพศ",
+
+    "nationality_Thai": "ไทย",
+    "nationality_French": "ฝรั่งเศส",
+    "nationality_American": "อเมริกัน"
+  },
+
+  "placeholder": {
+    "title": "คำนำหน้าชื่อ",
+    "select": "-- กรุณาเลือก --",
+    "birthday": "เดือน/วัน/ปี"
+  },
+
+  "message": {
+    "saveSuccess": "บันทึกสำเร็จ",
+    "deleteSuccess": "ลบสำเร็จ"
+  }
+}
